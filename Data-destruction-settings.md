@@ -1,0 +1,9 @@
+Once you have set up triggers, you can choose what actions your app will perform.
+* Run TRIM. After deleting data, a TRIM operation will be run, which will mark the blocks with deleted data as free. May make it difficult to recover deleted data, **recommended, especially if you are deleting files**. Requires root.
+* Wipe data. Factory reset the device if called from the primary user, otherwise deletes user data. Any superuser (admin, dhizuku, or root) will work, but if you have Android 14 or later and want to do factory reset, then dhizuku or root permissions are required. Remember that deleting all data will be obvious to the adversary.
+* Remove itself. After deleting the data, the app will delete itself. Rooting or dhizuku permissions is required, however, when used with dhizuku rights, Android devices will likely show a notification that the app has been uninstalled, making it obvious to the enemy. **It is strongly recommended to enable and use with root.**
+* Clear itself. The app will clear its data and permissions after finishing deleting your data. A less secure alternative to self-destruct for use with dhizuku privileges. If used with dhizuku privileges, it is incompatible with admin privileges. Requires dhizuku or root privileges, Android 9 and above.
+* Clear data. The app will clear its data after finishing deleting your data. Does not require permissions. After calling this function, the app can hide itself if the corresponding option is selected.
+* Hide itself. The app will hide itself after finishing deleting all data. Another less secure alternative to self-destruct for use with dhizuku privileges. **If this option is called with dhizuku privileges, the app will be hidden only from the launcher, but it will be visible in the settings!**. If used with dhizuku privileges, it is incompatible with admin privileges. Requires dhizuku or root privileges.
+
+You can also destroy data by clicking "Destroy data" text.
