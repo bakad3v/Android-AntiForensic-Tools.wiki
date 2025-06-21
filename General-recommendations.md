@@ -1,0 +1,7 @@
+Regardless of your usage scenarios, I recommend following these guidelines:
+* Use all triggers (duress password, USB connection, bruteforce, buttons). Data destruction will start on activation of one of these triggers. Each of them protects you from different types of attacks.
+* It is recommended to either erase all data on the device or delete the user profile. Files can not be deleted until the device is unlocked for the first time. If the trigger is activated before the device is unlocked for the first time, the deletion of files will begin only after unlocking, and only then can other actions, such as the self-destruction of the application, be started. Therefore, deleting files is only recommended if you do not want or cannot grant special permissions to the application. Better keep your secret files in a separate profile and delete it!
+* If you set up this app to delete data in the specified user profile, use "Disable multiuser UI" setting to disable user switching UI automatically. Otherwise an adversary may use the pull-down settings menu to get a list of your users from the lockscreen.
+* Stop unused profiles using "Profiles" menu
+* If you set up this app to delete data in the specified user profile, install this app in this user profile too and set up an app to wipe data on all triggers.
+* Make sure the app is working and data deletion with app uninstallation doesn't take too long. You can use logs to do some tests. Test before use! Test after updating the app! If something is wrong, please create an issue on GitHub and show logs.
