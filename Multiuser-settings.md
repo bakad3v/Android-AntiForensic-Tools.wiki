@@ -1,0 +1,4 @@
+* Disable multiuser UI when device locked/booted - UI for switching users would be disabled automatically on your device on boot or when screen locked. You will have to enable it manually in the settings every time you need to log in as new user. It will prevent discovery of your profiles via pull-down settings menu. Dhizuku or root privileges are required. 
+* Multiuser UI - if profiles settings are disabled on your device, you can enable them using this option. Root rights are required.
+* User switcher UI - you can enable or disable the GUI to switch between users. This setting can help you in case it is hidden in your Android settings. Requires root and Android 10 or higher.
+* Switch user permission - set up for the same purpose for Android 9. It is recommended to use only if the setting above did not work. Requires root or dhizuku and Android 9 or higher.
