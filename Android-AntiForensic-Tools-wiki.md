@@ -11,3 +11,18 @@ Here you can find a full description of all features of Android AntiForensic Too
 * [Root commands settings](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Root-commands-settings)
 * [Files deletion settings](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Files-deletion-settings)
 * [Logs settings](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Logs)
+
+## RU
+Здесь вы найдете полное описание всех возможностей приложения Android AntiForensic Tools и инструкции по его настройке. Пожалуйста, прочитайте [README](https://github.com/bakad3v/Android-AntiForensic-Tools/blob/master/README.md), если вам непонятно, зачем нужно это приложение и как его установить.
+* [Сценарии использования](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Usage-scenarios)
+* [Общие рекомендации](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/General-recommendations)
+* [Настройки пароля](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Setting-up-a-password)
+* [Настройки разрешений](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Permissions-settings)
+* [Настройки триггеров](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Triggers-settings)
+* [Настройки уничтожения данных](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Data-destruction-settings)
+* [Заметные настройки](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Permanent-settings)
+* [Многопользовательские настройки](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Multiuser-settings)
+* [Настройки профилей](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Profiles-settings)
+* [Настройки root комманд](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Root-commands-settings)
+* [Настройки удаления файлов](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Files-deletion-settings)
+* [Настройки логов](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Logs)
