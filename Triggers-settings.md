@@ -1,7 +1,18 @@
-Once the permissions are granted, you can configure the triggers. At the moment, the app supports four triggers:
+Once the permissions are granted, you can configure the triggers. At the moment, the app supports these triggers:
 * Run on duress password. The destruction of data will begin when a duress password (**not PIN-code!**) is entered (coincides with the password of the application). Accessibility service is required.
 * Prevent bruteforce. Data destruction will begin when a specified number of incorrect passwords are entered (default - 5). Administrator privileges are required.
 * Run on USB connection. Data destruction will begin when the USB device is connected. Charging from a computer also counts. Accessibility service is required. **Disable this option whenever you want to connect the device via USB.**
 * Run on power button clicks. Data destruction will start at the specified number of consecutive power button clicks (default is 5). Clicks are considered consecutive if less than the specified amount of time elapses between them. 
-There're two different implementations of this trigger: root mode and legacy mode. **It's recommended to not use the legacy mode.** In legacy mode application counts not button clicks, but screen on/off state switches caused by those clicks. There is delay between click and screen state change, and additional clicks made during this delay will not be counted. That means that you shouldn't click too fast that is pretty inconvenient.
+There're two different implementations of this trigger: root mode and legacy mode. **It's recommended to not use the legacy mode.** In legacy mode application counts not button clicks, but screen on/off state switches caused by those clicks. There is delay between click and screen state change, and additional clicks made during this delay will not be counted. That means that in this mode you shouldn't click too fast that is pretty inconvenient.
 * Run on volume button clicks. Data destruction will start at the specified number of consecutive volume button clicks (default is 5). Clicks are considered consecutive if less than the specified amount of time elapses between them.
+
+## RU
+После выдачи разрешений Вы можете настроить триггеры.
+На данный момент приложение поддерживает следующие триггеры:
+
+* Run on duress password. Уничтожение данных начнётся при вводе фейкового пароля (**не PIN-кода**), который совпадает с паролем приложения. Для работы требуется accessibility service.
+* Prevent bruteforce. Уничтожение данных начнётся при вводе заданного количества неверных паролей (по умолчанию - 5). Для работы требуются права администратора.
+* Run on USB connection. Уничтожение данных начнётся при подключении USB устройства. Зарядка от компьютера тоже считается. Для работы требуется accessibility service. Также можно выбрать опцию "Reboot on USB connection", в таком случае устройство просто перезагрузится при подключении USB и перейдёт в режим BFU. Отключайте эту опцию всегда, когда хотите подключить устройство через USB.
+* Run on power button clicks. Уничтожение данных начнется после указанного количества последовательных нажатий на кнопку питания (по умолчанию 5). Нажатия считаются последовательными, если между ними прошло меньше указанного времени. 
+Существует две различные реализации этого триггера: режим root и режим legacy. **Рекомендуется не использовать режим legacy.** В режиме legacy приложение считает не нажатия на кнопки, а переключения состояния экрана, вызванные этими нажатиями. Между нажатием и изменением состояния экрана существует задержка, и дополнительные нажатия, сделанные во время этой задержки, не будут засчитаны. Это означает, что в данном режиме не стоит нажимать на кнопку питания слишком быстро, что довольно неудобно.
+* Запуск по нажатию кнопок громкости. Уничтожение данных начнется после указанного количества последовательных нажатий на кнопку громкости (по умолчанию 5). Щелчки считаются последовательными, если между ними прошло меньше указанного времени.
