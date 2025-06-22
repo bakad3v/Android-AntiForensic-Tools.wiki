@@ -1,1 +1,13 @@
 Here you can find a full description of all features of Android AntiForensic Tools application and instructions on how to set it up. Please read the [README](https://github.com/bakad3v/Android-AntiForensic-Tools/blob/master/README.md) if you do not understand the purpose of this application and how to install it.
+* [Usage scenarios](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Usage-scenarios)
+* [General recommendations](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/General-recommendations)
+* [Setting up a password](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Setting-up-a-password)
+* [Permission settings](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Permissions-settings)
+* [Trigger settings](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Triggers-settings)
+* [Data destruction settings](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Data-destruction-settings)
+* [Permanent settings](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Permanent-settings)
+* [Multiuser settings](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Multiuser-settings)
+* [Profiles settings](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Profiles-settings)
+* [Root commands settings](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Root-commands-settings)
+* [Files deletion settings](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Files-deletion-settings)
+* [Logs settings](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Logs)
