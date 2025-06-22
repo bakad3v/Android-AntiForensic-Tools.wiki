@@ -1,1 +1,3 @@
 You can configure app to execute custom root commands when destroying data. To do this, grant root permissions to the application, open the root commands settings menu, enter the desired commands, save them and click on the green triangle icon.
+## RU
+Вы можете настроить выполнение кастомных рут-комманд при уничтожении данных. Для этого предоставьте приложению рут-права, откройте меню root commands settings, введите нужные команды, сохраните их и нажмите на иконку зелёного треугольника.
