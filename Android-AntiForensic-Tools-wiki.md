@@ -5,7 +5,7 @@ Here you can find a full description of all features of Android AntiForensic Too
 * [Permission settings](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Permissions-settings)
 * [Trigger settings](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Triggers-settings)
 * [Data destruction settings](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Data-destruction-settings)
-* [Permanent settings](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Noticeable-settings)
+* [Noticeable settings](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Noticeable-settings)
 * [Multiuser settings](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Multiuser-settings)
 * [Profiles settings](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Profiles-settings)
 * [Root commands settings](https://github.com/bakad3v/Android-AntiForensic-Tools/wiki/Root-commands-settings)
