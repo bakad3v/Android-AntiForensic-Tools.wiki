@@ -8,7 +8,8 @@ Regardless of your use case, I recommend following these guidelines:
 * If you use Shizuku for app self-destruction, enable app hiding as well, in case self-destruction fails.
 * If you configure this app to delete data in a specific user profile, install the app in that profile too and set it to delete all profile data when any trigger activates (only the profile’s data will be deleted).
 * Make sure the app works properly and that data deletion together with app uninstallation does not take too long. You can use logs for testing. Test the app before using it! Test the app again after updates! If something is wrong, please open an issue on GitHub and provide the logs.
-* The app includes a Setup Wizard to help you follow these recommendations.
+
+The app includes a Setup Wizard to help you follow these recommendations.
 
 ## RU
 Независимо от сценариев использования, я рекомендую следовать следующим рекомендациям:
