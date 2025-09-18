@@ -1,4 +1,14 @@
-After setting a password, open the settings. There, you will need to grant the application certain permissions. To enable the triggers, you must enable the accessibility service. Other actions require Dhizuku privileges, which are device owner privileges that can be obtained via Dhizuku, or Shizuku or root privileges. If you don't want to grant root rights, download [Dhizuku](https://github.com/iamr0s/Dhizuku) and [Shizuku](https://github.com/pixincreate/Shizuku/) and follow the instructions in these apps repositories to activate them. Note that some actions can only be performed with root privileges.
+After setting a password, you can proceed to the settings. Here, you will need to grant the app certain permissions. To enable triggers, the Accessibility service must be turned on.
+
+For other features, the following permissions are used:
+* Root rights – the highest level of privileges in Android, granting access to all app options.
+* [Dhizuku](https://github.com/iamr0s/Dhizuku) rights – device owner rights, which can be obtained through Dhizuku. Instructions for granting device owner rights to Dhizuku can be found in the app’s repository.
+* [Shizuku](https://github.com/pixincreate/Shizuku/) rights – permission to execute commands as Shell, which can be obtained through Shizuku. Shizuku can be activated via wireless debugging; you can read about activation in the app’s repository. Shizuku’s use is limited, as it requires Android 11 or higher for self-activation, can only activate some time after the first device unlock, and only when a Wi-Fi network is available.
 
 ## RU
-После установки пароля вы можете перейти в настройки. Здесь нужно будет выдать приложению определённые разрешения. Для работы триггеров потребуется включить Accessibility service. Для остальных действий требуются либо права Dhizuku (права владельца устройства, которые можно получить через Dhizuku), либо права Shizuku, либо root-права. Если вы не хотите предоставлять root-права, установите [Dhizuku](https://github.com/iamr0s/Dhizuku) и [Shizuku](https://github.com/pixincreate/Shizuku/) и активируйте эти приложения по инструкциям из их репозиториев. Некоторые действия можно выполнить только с root-правами.
+После установки пароля вы можете перейти в настройки. Здесь нужно будет выдать приложению определённые разрешения. Для работы триггеров потребуется включить Accessibility service. 
+
+Для остальных действий используются следующие разрешения:
+* Root права - максимальные права в Android, открывают доступ ко всем опциям приложения
+* Права [Dhizuku](https://github.com/iamr0s/Dhizuku) - права владельца устройства, которые можно получить через Dhizuku. Инструкцию по предоставлению прав владельца устройства Dhizuku можно прочитать в репозитории приложения.
+* Права [Shizuku](https://github.com/pixincreate/Shizuku/) - права на выполнение команд от имени Shell, которые можно получить через Shizuku. Shizuku может быть активирован через беспроводную отладку, про её активацию вы можете прочитать в репозитории приложения. Применение Shizuku ограничено тем, что Shizuku требует Android 11 или выше для самоактивации, может активироваться лишь спустя некоторое время после первой разблокировки устройства и лишь при наличии сети WI-FI.
