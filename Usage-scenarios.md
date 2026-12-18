@@ -1,8 +1,24 @@
-Depending on which threat model you consider more realistic, I recommend different app settings:
+This app is primarily recommended for discreetly destroying data stored in a separate Android user profile without attracting the adversary’s attention. For this use case, the recommended setup procedure is as follows:
 
-* If you believe the risks associated with rooting the device are not worth it, or you think you won’t face consequences if an adversary discovers the app wiped your data, do not grant the app root rights. Configure the app to wipe all device data and disable safe mode. You can also configure removal of the secondary user profile and self-destruction via Shizuku, but remember that self-destruction via Shizuku is less reliable than self-destruction using root.
+1. In the Setup Wizard, tap any item under **Grant necessary permissions**. Grant the app root permissions, followed by device administrator privileges and accessibility service permissions.
+2. In the Setup Wizard, tap **Install the correct app version** and install the `testOnly` version of the app.
+3. In the Setup Wizard, tap any item under **Set up triggers** and configure all the necessary triggers. I recommend using a combination of the password length trigger, the failed lock screen password attempts trigger, the consecutive power button presses trigger, and, if convenient for you, the USB connection trigger.
+4. In the Setup Wizard, tap **Profile deletion** and open the user management settings. Create a new user, select it, and enable its deletion.
+5. In the Setup Wizard, tap **Setup automatically** under **Set up antiforensic protection**.
 
-* If, however, you are concerned that obvious data deletion or traces of the app on the device would cause you problems, grant the app root rights. In that case, I recommend configuring removal of the secondary user profile and self-destruction using root.
+It is also recommended to install the app in the newly created user profile, but configure it slightly differently:
+
+1. In the Setup Wizard, tap any item under **Grant necessary permissions**. Grant the app root permissions, followed by device administrator privileges and accessibility service permissions.
+2. In the Setup Wizard, tap **Install the correct app version** and install the `testOnly` version of the app.
+3. In the Setup Wizard, tap any item under **Set up triggers** and configure all the necessary triggers. I recommend using a combination of the password length trigger, the failed lock screen password attempts trigger, the consecutive power button presses trigger, and, if convenient for you, the USB connection trigger.
+4. In the Setup Wizard, tap **Wipe device/current user data** and enable this option in the settings.
+5. In the Setup Wizard, tap **Setup automatically** under **Set up antiforensic protection**.
+
+If you believe that you will not face any consequences if your adversary discovers that the app has deleted your data, and you are prepared to lose all your data, I recommend installing GrapheneOS and configuring its built-in duress password feature instead of using this app.
+
+If installing GrapheneOS is not an option but you still need to wipe all data on your device, configure the app to perform a full device wipe. To do so, follow the setup procedure recommended above for the secondary user, but apply it only to the primary user.
+
+If you do not want to grant the app root permissions, you can also try configuring secondary user profile deletion and app self-destruction using Shizuku and Dhizuku. However, keep in mind that the app is less reliable when using Shizuku and Dhizuku than when using root permissions.
 
 ## RU
 Это приложение рекомендуется использовать прежде всего для того, чтобы незаметно для глаз противника уничтожить данные в отдельном пользователе. В таком случае рекомендованная последовательность действий при настройке приложения выглядит так:
